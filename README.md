@@ -4,7 +4,7 @@
 
 ---
 
-## 📌 Introduction
+##  Introduction
 
 For millions of farmers across India, timely access to agricultural information—such as crop disease identification, weather updates, and mandi (market) prices—can make the difference between a successful harvest and a heavy financial loss. However, existing digital tools present significant barriers: complex mobile interfaces, text-heavy portals, and a lack of support for regional Indian languages or casual code-mixed conversations (Hinglish/Hindi).
 
@@ -15,7 +15,7 @@ To bridge this digital divide, I built **AgentX**—a voice-first, multilingual 
 
 ---
 
-## 🏗️ High-Level System Architecture
+##  High-Level System Architecture
 
 AgentX operates as a real-time, bi-directional voice pipeline built on the **LiveKit Agent Framework**.
 
@@ -55,29 +55,29 @@ AgentX operates as a real-time, bi-directional voice pipeline built on the **Liv
 
 ---
 
-## 🌟 Key Features of AgentX
+##  Key Features of AgentX
 
 ### 1. 🎙️ Natural Voice AI (Powered by Murf Falcon 2)
 AgentX converses naturally without mechanical or robotic delays. By integrating **Murf Falcon 2**, the agent produces ultra-realistic Indian accent voice responses that sound trustworthy and easy to understand over mobile speakers.
 
-### 2. 🌾 Crop Intelligence & Disease Diagnosis
+### 2.  Crop Intelligence & Disease Diagnosis
 Farmers can describe symptoms (e.g., *"Meri gehun ki fasal ke patte peele ho rahe hain"* / *"Wheat leaves turning yellow"*). AgentX cross-references agronomy guides to suggest exact diagnosis and organic or chemical treatment dosages.
 
-### 3. 🌤️ Weather Intelligence
+### 3.  Weather Intelligence
 AgentX checks hyper-local weather forecasts using live APIs before advising on irrigation, pesticide spraying, or harvesting schedules. For example, if rain is predicted in 24 hours, it warns the farmer not to apply pesticides.
 
-### 4. 📈 Market Intelligence (Mandi Prices)
+### 4.  Market Intelligence (Mandi Prices)
 Farmers can query live commodity rates across regional Mandis (e.g., *"Aaj Indore mandi me Gehun ka bhav kya hai?"*). AgentX retrieves real-time pricing data to help farmers decide when and where to sell for maximum profit.
 
-### 5. 🗣️ Multilingual & Code-Mixed Support (Hindi / Hinglish / Devanagari)
+### 5.  Multilingual & Code-Mixed Support (Hindi / Hinglish / Devanagari)
 AgentX naturally understands code-mixed speech (mixing Hindi and English terms like *"pest control"*, *"urea"*, *"irrigation"*, *"weather warning"*) and responds accurately in Hinglish or fluent Hindi.
 
-### 6. 🧠 AI + RAG (Knowledge-Backed Answers)
+### 6.  AI + RAG (Knowledge-Backed Answers)
 Agricultural guidance requires high precision. AgentX uses RAG over verified government agricultural bulletins and agronomic research papers to ground all responses in facts, ensuring zero dangerous hallucinations.
 
 ---
 
-## 🛠️ The Hardest Challenges & Solutions
+##  The Hardest Challenges & Solutions
 
 Building a real-time voice agent for rural Indian contexts came with technical hurdles. Here is how I solved them:
 
@@ -93,7 +93,7 @@ Building a real-time voice agent for rural Indian contexts came with technical h
 
 ---
 
-## 🚀 Step-by-Step Guide: How to Build & Run AgentX
+##  Step-by-Step Guide: How to Build & Run AgentX
 
 Want to run AgentX locally or build your own voice agent? Follow these steps:
 
@@ -139,12 +139,12 @@ python agent.py dev
 ### Step 5: Connect and Test
 Open the LiveKit Agents Playground or your custom frontend client, connect to the room, and start speaking to **AgentX** in Hindi or Hinglish:
 
-> 🗣️ **Farmer**: *"Namaste AgentX, aaj meri fasal ke liye mausam kaisa rahega?"*  
-> 🤖 **AgentX**: *"Namaste! Aaj aapke ilake me halki baarish hone ki sambhavna hai, isliye aaj keeTnaashak ka chhidkaav na karein."*
+>  **Farmer**: *"Namaste AgentX, aaj meri fasal ke liye mausam kaisa rahega?"*  
+>  **AgentX**: *"Namaste! Aaj aapke ilake me halki baarish hone ki sambhavna hai, isliye aaj keeTnaashak ka chhidkaav na karein."*
 
 ---
 
-## 🎯 Conclusion & Acknowledgments
+##  Conclusion & Acknowledgments
 
 Over the 10 Days of AI Voice Agents challenge, building **AgentX** demonstrated the immense power of voice-first AI for Bharat. Voice bridges literacy and digital access gaps, making advanced crop, weather, and market intelligence accessible to every farmer.
 
